@@ -1,0 +1,13 @@
+﻿checkpoints/
+eval_results_tinyllava/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.rar
+*.zip
+.idea/
+.vscode/
+__pycache__/
+*.pyc
